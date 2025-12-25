@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+</head>
+<body>
+    <header>
+        <h1>Алексанра Ярг</h1>
+        <p>Веб-разработчик</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main>
+        <section>
+            <h2>Свяжитесь со мной</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Личная информация</legend>
+                    <label for="firstName">Имя:</form>
+                    <input type="text" id="firstName" name="firstName" required>
+
+                    <label for="lasttName">Фамилия:</form>
+                    <input type="text" id="lastName" name="lastName" required>
+
+                    <label for="email">Email:</form>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Телефон:</form>
+                    <input type="phone" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Формат: 123-456-7890">
+
+                    <label for="birthDate">Дата рождения:</form>
+                    <input type="birthDate" id="birthDate" name="birthDate">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Дополнительная информация</legend>
+                    <label for="gender">Пол:</label>
+                    <select id="gender" name="gender">
+                        <option value="">Выберите пол</option>
+                        <option value="male">Мужской</option>
+                        <option value="female">Женский</option>
+                        <option value="other">Другой</option>
+                    </select>
+
+                    <p>Интересы:</p>
+                    <input type="checkbox" id="web" name="interests" value="web">
+                    <label for="web">Веб-разработка</label><br>
+
+                    <input type="checkbox" id="design" name="interests" value="design">
+                    <label for="design">Дизайн</label><br>
+
+                    <input type="checkbox" id="programming" name="interests" value="programming">
+                    <label for="programming">Программирование</label><br>
+
+                    <p>Опыт работы:</p>
+                    <input type="radio" id="beginner" name="experience" value="beginner">
+                    <label for="beginner">Начинающий</label><br>
+
+                    <input type="radio" id="intermediate" name="experience" value="intermediate">
+                    <label for="intermediate">Средний уровень</label><br>
+
+                    <input type="radio" id="advanced" name="experience" value="advanced">
+                    <label for="advanced">Продвинутый</label><br>
+
+                    <label for="bio">О себе:</label>
+                    <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Расскажите немного о себе..."></textarea>
+                </fieldset>
+
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">Я согласен с условиями использования</label>
+
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить форму</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Александра Ярг. Все права защищены.</p>
+    </footer>
+</body>
+</html>

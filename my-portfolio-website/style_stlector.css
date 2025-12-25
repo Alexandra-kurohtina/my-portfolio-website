@@ -1,0 +1,40 @@
+* {margin: 1%;}
+
+#one {
+    width: 15%;
+    height: 10%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 20pt;
+    background-color: #411adb;
+    border: 1px #000 solid;
+    text-align: center;
+    align-content: center;
+
+}
+
+.two{
+    width: 30%;
+    height: 10%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 20pt;
+    background-color: #ff9500;
+    border: 1px #000 solid;
+    border-radius: 15%;
+    text-align: center;
+    align-content: center;
+
+}
+
+div{
+    width: 30%;
+    height: 10%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 20pt;
+    background-color: #411adb;
+    border: 1px #000 solid;
+    text-align: center;
+    align-content: center;
+}

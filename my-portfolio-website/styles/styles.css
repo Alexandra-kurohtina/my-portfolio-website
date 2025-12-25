@@ -1,0 +1,13 @@
+#h1-head{
+
+}
+
+a:hover{
+    border: 3px rgb(108, 106, 216) solid;
+}
+a:active{
+    font-size: 30px;
+}
+h3::first-letter{
+    fon
+}
